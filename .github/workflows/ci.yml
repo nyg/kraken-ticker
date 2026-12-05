@@ -1,0 +1,18 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches:
+      - master
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+permissions:
+  contents: read
+
+jobs:
+  ci:
+    uses: nyg/workflows/.github/workflows/pnpm-ci.yml@2336a954e5de2ad0fe93fb213168f312c5663cdc # feat/pnpm-ci-workflow
