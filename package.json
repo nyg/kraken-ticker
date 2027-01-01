@@ -32,13 +32,13 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@nyg/eslint-config": "github:nyg/eslint-config#v1.0.1",
+    "@nyg/eslint-config": "github:nyg/eslint-config#v1.1.0",
     "@tailwindcss/vite": "4.3.5",
-    "@vitejs/plugin-react": "6.3.0",
-    "eslint": "10.16.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "eslint": "10.17.0",
     "tailwindcss": "4.3.5",
-    "vite": "8.4.0",
+    "vite": "8.4.6",
     "vitest": "5.1.2"
   },
-  "packageManager": "pnpm@12.24.0"
+  "packageManager": "pnpm@12.31.0"
 }
