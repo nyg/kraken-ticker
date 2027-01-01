@@ -17,4 +17,4 @@ permissions:
 
 jobs:
   deploy:
-    uses: nyg/workflows/.github/workflows/pnpm-pages.yml@738f3fcab5b5af1c2b0d2119d1628e220d7c05f5 # v1.3.0
+    uses: nyg/workflows/.github/workflows/pnpm-pages.yml@2f1f82c3a21ce6c6afd63121b1cc44ddde7cb12c # v1.7.0

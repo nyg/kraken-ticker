@@ -15,4 +15,4 @@ permissions:
 
 jobs:
   ci:
-    uses: nyg/workflows/.github/workflows/pnpm-ci.yml@9e4a0d91fb9643aa5fd1be822151b606401b7aa7 # v1.1.0
+    uses: nyg/workflows/.github/workflows/pnpm-ci.yml@2f1f82c3a21ce6c6afd63121b1cc44ddde7cb12c # v1.7.0
